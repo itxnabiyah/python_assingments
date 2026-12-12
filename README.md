@@ -7,3 +7,4 @@ This repository contains my first Python assignments.
 4. Fixing Broken Math
 5. Total Fee Calculator
 6. Even and Odd
+7. Dataset readiness chek
